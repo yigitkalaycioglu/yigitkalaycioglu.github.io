@@ -54,7 +54,8 @@ jobs:
         run: |
           curl -fsSL -o "$RUNNER_TEMP/in.osm.pbf" "https://download.geofabrik.de/${{ matrix.ulke.yol }}-latest.osm.pbf"
           gradle -q -p .github/rota run --args="$RUNNER_TEMP/in.osm.pbf $RUNNER_TEMP/graf $RUNNER_TEMP/${{ matrix.ulke.id }}.zip"
-          gh release upload "${{ needs.hazirla.outputs.tag }}" "$RUNNER_TEMP/${{ matrix.ulke.id }}.zip" --clobber
+          (cd "$RUNNER_TEMP" && sha256sum "${{ matrix.ulke.id }}.zip" | cut -d' ' -f1 > "${{ matrix.ulke.id }}.zip.sha256")
+          gh release upload "${{ needs.hazirla.outputs.tag }}" "$RUNNER_TEMP/${{ matrix.ulke.id }}.zip" "$RUNNER_TEMP/${{ matrix.ulke.id }}.zip.sha256" --clobber
 
   yayinla:
     needs: [hazirla, paket]
