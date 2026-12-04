@@ -4,9 +4,10 @@
   "routingPacks": [
     {
       "id": "TR",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/TR.zip",
-      "bytes": 353380663,
-      "version": "2026-11-08"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/TR.zip",
+      "bytes": 353978859,
+      "version": "2026-12-04",
+      "sha256": "c4fb34dc7d3e436e000531afedd69798767bca5d1aca3f14358ffb8d650756f2"
     },
     {
       "id": "GB",
@@ -40,15 +41,17 @@
     },
     {
       "id": "GR",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/GR.zip",
-      "bytes": 172867685,
-      "version": "2026-11-08"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/GR.zip",
+      "bytes": 173000208,
+      "version": "2026-12-04",
+      "sha256": "ed9aa7b05a01a778fa78373857708c83dee30c3615ee68a654b6a5ea44286139"
     },
     {
       "id": "AZ",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/AZ.zip",
-      "bytes": 37608972,
-      "version": "2026-11-08"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/AZ.zip",
+      "bytes": 38309194,
+      "version": "2026-12-04",
+      "sha256": "02670db74a5f92d20c93c3a7342767269be8b7de20ce45b1d1fc705003ef8326"
     },
     {
       "id": "BR",
@@ -58,9 +61,10 @@
     },
     {
       "id": "MX",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/MX.zip",
-      "bytes": 521660005,
-      "version": "2026-11-08"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/MX.zip",
+      "bytes": 521773858,
+      "version": "2026-12-04",
+      "sha256": "7fae65f3fbcbf56d5f1c6d12257da66dedfb5eb73c57f46c677385596bf5851c"
     },
     {
       "id": "IN",
@@ -70,9 +74,10 @@
     },
     {
       "id": "ID",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/ID.zip",
-      "bytes": 570696126,
-      "version": "2026-11-08"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/ID.zip",
+      "bytes": 571434077,
+      "version": "2026-12-04",
+      "sha256": "9f9bcd4f5ae26e52396c79bbb251cd51490afecf0be5a01eb5871a18b2b31e6a"
     },
     {
       "id": "JP",
@@ -82,15 +87,17 @@
     },
     {
       "id": "KR",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/KR.zip",
-      "bytes": 164800318,
-      "version": "2026-11-08"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/KR.zip",
+      "bytes": 165898139,
+      "version": "2026-12-04",
+      "sha256": "e830253f63eea373782fc0cdbae99adef09626904d6103d15285ee3697773d80"
     },
     {
       "id": "AU",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/AU.zip",
-      "bytes": 258708274,
-      "version": "2026-11-08"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/AU.zip",
+      "bytes": 259472417,
+      "version": "2026-12-04",
+      "sha256": "3b54b21b5b7ac1ac2a6121ebb10d32ac5b22fe38e9abf1717181c38378073c3d"
     },
     {
       "id": "EG",
@@ -107,80 +114,91 @@
     },
     {
       "id": "DE-bayern",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-bayern.zip",
-      "bytes": 158973546,
-      "version": "2026-11-08",
-      "region": "Bayern"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-bayern.zip",
+      "bytes": 159176670,
+      "version": "2026-12-04",
+      "region": "Bayern",
+      "sha256": "256df5172c93f8cddd5e30313b85979b2e04129cf30f44d2847cb1b4f18da6e3"
     },
     {
       "id": "DE-berlin",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-berlin.zip",
-      "bytes": 11228991,
-      "version": "2026-11-08",
-      "region": "Berlin"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-berlin.zip",
+      "bytes": 11244646,
+      "version": "2026-12-04",
+      "region": "Berlin",
+      "sha256": "18cc1056162dd1ab91140aab146d5b87493e9f177c02f77924ae9fd4a75a8db9"
     },
     {
       "id": "DE-brandenburg",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-brandenburg.zip",
-      "bytes": 39047168,
-      "version": "2026-11-08",
-      "region": "Brandenburg (mit Berlin)"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-brandenburg.zip",
+      "bytes": 39089762,
+      "version": "2026-12-04",
+      "region": "Brandenburg (mit Berlin)",
+      "sha256": "b2d8cb864d725ac1f9dede7e05f059f4312a21c18dc782c6581433f0096a95fe"
     },
     {
       "id": "DE-bremen",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-bremen.zip",
-      "bytes": 2416637,
-      "version": "2026-11-08",
-      "region": "Bremen"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-bremen.zip",
+      "bytes": 2416934,
+      "version": "2026-12-04",
+      "region": "Bremen",
+      "sha256": "586264e7457c26015affc1120eaf37f19d9de8a3aa7824eef77f083d9b6a83dd"
     },
     {
       "id": "DE-hamburg",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-hamburg.zip",
-      "bytes": 5585741,
-      "version": "2026-11-08",
-      "region": "Hamburg"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-hamburg.zip",
+      "bytes": 5591456,
+      "version": "2026-12-04",
+      "region": "Hamburg",
+      "sha256": "a11d5fa01ef74a6087c5a217da8688077e17f7e912c95b2a1cdef302bb93a8d0"
     },
     {
       "id": "DE-hessen",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-hessen.zip",
-      "bytes": 56186677,
-      "version": "2026-11-08",
-      "region": "Hessen"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-hessen.zip",
+      "bytes": 56238351,
+      "version": "2026-12-04",
+      "region": "Hessen",
+      "sha256": "e90bc3a7d77e92cf094cf004a86272dfc5de4240e49f8d4d96660455d7308ad0"
     },
     {
       "id": "DE-mecklenburg-vorpommern",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-mecklenburg-vorpommern.zip",
-      "bytes": 17691828,
-      "version": "2026-11-08",
-      "region": "Mecklenburg-Vorpommern"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-mecklenburg-vorpommern.zip",
+      "bytes": 17732677,
+      "version": "2026-12-04",
+      "region": "Mecklenburg-Vorpommern",
+      "sha256": "8dbdc14ac737055818963e2b5958960b0975fb66202efdf3978531fe02b5eb27"
     },
     {
       "id": "DE-niedersachsen",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-niedersachsen.zip",
-      "bytes": 79337883,
-      "version": "2026-11-08",
-      "region": "Niedersachsen (mit Bremen)"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-niedersachsen.zip",
+      "bytes": 79504905,
+      "version": "2026-12-04",
+      "region": "Niedersachsen (mit Bremen)",
+      "sha256": "5303780706e12b62023b9e4026d7ace581653b950e1fcb70588fd6a9aea5b3e5"
     },
     {
       "id": "DE-nordrhein-westfalen",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-nordrhein-westfalen.zip",
-      "bytes": 119006852,
-      "version": "2026-11-08",
-      "region": "Nordrhein-Westfalen"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-nordrhein-westfalen.zip",
+      "bytes": 119167439,
+      "version": "2026-12-04",
+      "region": "Nordrhein-Westfalen",
+      "sha256": "0000faf8abaf6a348fed9230fea34580307ef2e371389477b4df7b009f62891d"
     },
     {
       "id": "DE-rheinland-pfalz",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-rheinland-pfalz.zip",
-      "bytes": 49537602,
-      "version": "2026-11-08",
-      "region": "Rheinland-Pfalz"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-rheinland-pfalz.zip",
+      "bytes": 49612854,
+      "version": "2026-12-04",
+      "region": "Rheinland-Pfalz",
+      "sha256": "22b2d281a39c1bff6f885211ea1c7ccdbf2c3e53c52f6dc62f69b5eb5f7a2925"
     },
     {
       "id": "DE-saarland",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-saarland.zip",
-      "bytes": 7422822,
-      "version": "2026-11-08",
-      "region": "Saarland"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-saarland.zip",
+      "bytes": 7436996,
+      "version": "2026-12-04",
+      "region": "Saarland",
+      "sha256": "2d5f31c34791e5960fb0550ecd212cdcc377a5d487af31d8846104c1a1f6a1cf"
     },
     {
       "id": "DE-sachsen",
@@ -191,94 +209,107 @@
     },
     {
       "id": "DE-sachsen-anhalt",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-sachsen-anhalt.zip",
-      "bytes": 24803081,
-      "version": "2026-11-08",
-      "region": "Sachsen-Anhalt"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-sachsen-anhalt.zip",
+      "bytes": 24911520,
+      "version": "2026-12-04",
+      "region": "Sachsen-Anhalt",
+      "sha256": "5f99accfe35c3c04aa7d126501348776e58f259e830294a7e3290af1af67b538"
     },
     {
       "id": "DE-schleswig-holstein",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-schleswig-holstein.zip",
-      "bytes": 23707334,
-      "version": "2026-11-08",
-      "region": "Schleswig-Holstein"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-schleswig-holstein.zip",
+      "bytes": 23723858,
+      "version": "2026-12-04",
+      "region": "Schleswig-Holstein",
+      "sha256": "b3478044a89def47a400bb57070f104d537e603329a697de70d170a6c44b5110"
     },
     {
       "id": "DE-thueringen",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/DE-thueringen.zip",
-      "bytes": 27636607,
-      "version": "2026-11-08",
-      "region": "Thüringen"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/DE-thueringen.zip",
+      "bytes": 27667368,
+      "version": "2026-12-04",
+      "region": "Thüringen",
+      "sha256": "d6b4812e8b81917fbbf62fff67ab1761e2217b9d6e4a2d28a77322cdc2c1796b"
     },
     {
       "id": "FR-alsace",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-alsace.zip",
-      "bytes": 20467772,
-      "version": "2026-11-08",
-      "region": "Alsace"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-alsace.zip",
+      "bytes": 20518594,
+      "version": "2026-12-04",
+      "region": "Alsace",
+      "sha256": "046fad79761f92110768cc612c04a6d6270d9a664fb10284ce3999bb00db85e5"
     },
     {
       "id": "FR-aquitaine",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-aquitaine.zip",
-      "bytes": 59148807,
-      "version": "2026-11-08",
-      "region": "Aquitaine"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-aquitaine.zip",
+      "bytes": 59321649,
+      "version": "2026-12-04",
+      "region": "Aquitaine",
+      "sha256": "74d939b042dacbe5133b89e99086c73df1d9bca741bd71c975279763a01fa219"
     },
     {
       "id": "FR-auvergne",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-auvergne.zip",
-      "bytes": 36996788,
-      "version": "2026-11-08",
-      "region": "Auvergne"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-auvergne.zip",
+      "bytes": 37058473,
+      "version": "2026-12-04",
+      "region": "Auvergne",
+      "sha256": "fcd408f012decc64e88ae05a78daebe19c93e9a2ca5c03222809ae1be305d6d8"
     },
     {
       "id": "FR-basse-normandie",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-basse-normandie.zip",
-      "bytes": 27502565,
-      "version": "2026-11-08",
-      "region": "Basse-Normandie"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-basse-normandie.zip",
+      "bytes": 27537457,
+      "version": "2026-12-04",
+      "region": "Basse-Normandie",
+      "sha256": "dbb44bf1958c721d2c5eab21efbe42a82375eef1d8443603d2097fdbcbf2a6a7"
     },
     {
       "id": "FR-bourgogne",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-bourgogne.zip",
-      "bytes": 35376391,
-      "version": "2026-11-08",
-      "region": "Bourgogne"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-bourgogne.zip",
+      "bytes": 35533835,
+      "version": "2026-12-04",
+      "region": "Bourgogne",
+      "sha256": "9c2cb35b7628787c5d4c2ce10830d81548775c72dce2bc8ebe9e38289e02f8f6"
     },
     {
       "id": "FR-bretagne",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-bretagne.zip",
-      "bytes": 52367139,
-      "version": "2026-11-08",
-      "region": "Bretagne"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-bretagne.zip",
+      "bytes": 52449684,
+      "version": "2026-12-04",
+      "region": "Bretagne",
+      "sha256": "5cc2710f49636d0a0d46f90c78f6ae6fba84123ee2ccaf36c7b445df314710ee"
     },
     {
       "id": "FR-centre",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-centre.zip",
-      "bytes": 42378390,
-      "version": "2026-11-08",
-      "region": "Centre"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-centre.zip",
+      "bytes": 42506574,
+      "version": "2026-12-04",
+      "region": "Centre",
+      "sha256": "8f36957b8e6b08e4943a06e3a761b149fbeacce8fbd3fa16de33c55842b8f557"
     },
     {
       "id": "FR-champagne-ardenne",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-champagne-ardenne.zip",
-      "bytes": 22689571,
-      "version": "2026-11-08",
-      "region": "Champagne Ardenne"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-champagne-ardenne.zip",
+      "bytes": 22712318,
+      "version": "2026-12-04",
+      "region": "Champagne Ardenne",
+      "sha256": "8d81d3748da7083661c58ab13de416bf05c00ef23aa8b162b39bea5142a6bd15"
     },
     {
       "id": "FR-corse",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-corse.zip",
-      "bytes": 7019217,
-      "version": "2026-11-08",
-      "region": "Corse"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-corse.zip",
+      "bytes": 7021666,
+      "version": "2026-12-04",
+      "region": "Corse",
+      "sha256": "bea9d88e6c4d4742f316e046325fee79c3c71e3334772cfa2db8a039322348fb"
     },
     {
       "id": "FR-franche-comte",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-franche-comte.zip",
-      "bytes": 24194366,
-      "version": "2026-11-08",
-      "region": "Franche Comte"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-franche-comte.zip",
+      "bytes": 24232016,
+      "version": "2026-12-04",
+      "region": "Franche Comte",
+      "sha256": "b843873c1ff430ccbf965d2c497d788031f84a4a3de942e7501d66061302f320"
     },
     {
       "id": "FR-guadeloupe",
@@ -289,17 +320,19 @@
     },
     {
       "id": "FR-guyane",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-guyane.zip",
-      "bytes": 1876968,
-      "version": "2026-11-08",
-      "region": "Guyane"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-guyane.zip",
+      "bytes": 1888169,
+      "version": "2026-12-04",
+      "region": "Guyane",
+      "sha256": "494f52796b05821de4645be6bbb381c5bf9d797b51cf86529ef6776ca7545708"
     },
     {
       "id": "FR-haute-normandie",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-haute-normandie.zip",
-      "bytes": 18481703,
-      "version": "2026-11-08",
-      "region": "Haute-Normandie"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-haute-normandie.zip",
+      "bytes": 18556878,
+      "version": "2026-12-04",
+      "region": "Haute-Normandie",
+      "sha256": "0e0332aa48ccf2a43515b5c95909d04e81257a1bd82dbdedd142efae0f253fd6"
     },
     {
       "id": "FR-ile-de-france",
@@ -310,24 +343,27 @@
     },
     {
       "id": "FR-languedoc-roussillon",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-languedoc-roussillon.zip",
-      "bytes": 54000039,
-      "version": "2026-11-08",
-      "region": "Languedoc-Roussillon"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-languedoc-roussillon.zip",
+      "bytes": 54079520,
+      "version": "2026-12-04",
+      "region": "Languedoc-Roussillon",
+      "sha256": "02614291062261ac80e7ff212bfb746317620d0614b133e398aace0c21cc9e73"
     },
     {
       "id": "FR-limousin",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-limousin.zip",
-      "bytes": 22369392,
-      "version": "2026-11-08",
-      "region": "Limousin"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-limousin.zip",
+      "bytes": 22403563,
+      "version": "2026-12-04",
+      "region": "Limousin",
+      "sha256": "155eda0aa8c4e360dcb1f1e771c191178f01c4ebf0da310fbe94466758d46616"
     },
     {
       "id": "FR-lorraine",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-lorraine.zip",
-      "bytes": 30679017,
-      "version": "2026-11-08",
-      "region": "Lorraine"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-lorraine.zip",
+      "bytes": 30732521,
+      "version": "2026-12-04",
+      "region": "Lorraine",
+      "sha256": "0b13c38dc1c778fcf46ae3d8347df59ea14d64acb220db47cae080e700efcfdc"
     },
     {
       "id": "FR-martinique",
@@ -338,10 +374,11 @@
     },
     {
       "id": "FR-mayotte",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-mayotte.zip",
-      "bytes": 838359,
-      "version": "2026-11-08",
-      "region": "Mayotte"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-mayotte.zip",
+      "bytes": 838170,
+      "version": "2026-12-04",
+      "region": "Mayotte",
+      "sha256": "1385ac0fb8c9e9cd86f11a08333e1404c67f87122dc924eb22c7549af9741ad5"
     },
     {
       "id": "FR-midi-pyrenees",
@@ -352,10 +389,11 @@
     },
     {
       "id": "FR-nord-pas-de-calais",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-nord-pas-de-calais.zip",
-      "bytes": 29145860,
-      "version": "2026-11-08",
-      "region": "Nord-Pas-de-Calais"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-nord-pas-de-calais.zip",
+      "bytes": 29322377,
+      "version": "2026-12-04",
+      "region": "Nord-Pas-de-Calais",
+      "sha256": "9b271c7bef349d37cae00f9e4b38ceb8bb5296b50853fe3f3984c428e6e9f734"
     },
     {
       "id": "FR-pays-de-la-loire",
@@ -366,24 +404,27 @@
     },
     {
       "id": "FR-picardie",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-picardie.zip",
-      "bytes": 21840542,
-      "version": "2026-11-08",
-      "region": "Picardie"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-picardie.zip",
+      "bytes": 21877103,
+      "version": "2026-12-04",
+      "region": "Picardie",
+      "sha256": "e2d915aab6a2832d4be629f981db13e6275c7171a2d7dda6b6cc4c7d2b022cf1"
     },
     {
       "id": "FR-poitou-charentes",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-poitou-charentes.zip",
-      "bytes": 37704279,
-      "version": "2026-11-08",
-      "region": "Poitou-Charentes"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-poitou-charentes.zip",
+      "bytes": 37850785,
+      "version": "2026-12-04",
+      "region": "Poitou-Charentes",
+      "sha256": "2465b56c9dbdabcc181c3316764e2764bf028bcffd66203ce9c578957bd2cc04"
     },
     {
       "id": "FR-provence-alpes-cote-d-azur",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/FR-provence-alpes-cote-d-azur.zip",
-      "bytes": 65788957,
-      "version": "2026-11-08",
-      "region": "Provence Alpes-Cote-d'Azur"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/FR-provence-alpes-cote-d-azur.zip",
+      "bytes": 66001639,
+      "version": "2026-12-04",
+      "region": "Provence Alpes-Cote-d'Azur",
+      "sha256": "cb3d4cc9582302796cc500533dbaa2f2358b1f4b719f0892282ae3a4944b843f"
     },
     {
       "id": "FR-reunion",
@@ -401,10 +442,11 @@
     },
     {
       "id": "RU-central-fed-district",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/RU-central-fed-district.zip",
-      "bytes": 199303001,
-      "version": "2026-11-08",
-      "region": "Central Federal District"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/RU-central-fed-district.zip",
+      "bytes": 199606546,
+      "version": "2026-12-04",
+      "region": "Central Federal District",
+      "sha256": "427cfa9b8c51c5e0982b68d112cf2eb932f718bbe6a74bf36320893a89a95bcc"
     },
     {
       "id": "RU-crimean-fed-district",
@@ -422,17 +464,19 @@
     },
     {
       "id": "RU-kaliningrad",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/RU-kaliningrad.zip",
-      "bytes": 4876431,
-      "version": "2026-11-08",
-      "region": "Kaliningrad"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/RU-kaliningrad.zip",
+      "bytes": 4879392,
+      "version": "2026-12-04",
+      "region": "Kaliningrad",
+      "sha256": "bd9c451527a59bf30122b836068445eef90f57d024e264582d001ca8e97357f1"
     },
     {
       "id": "RU-north-caucasus-fed-district",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/RU-north-caucasus-fed-district.zip",
-      "bytes": 29423315,
-      "version": "2026-11-08",
-      "region": "North Caucasus Federal District"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/RU-north-caucasus-fed-district.zip",
+      "bytes": 29490247,
+      "version": "2026-12-04",
+      "region": "North Caucasus Federal District",
+      "sha256": "ffce9daf11ceff56bd5978e2dcaedd8f07f155d1ac7987ff26362f048acdd690"
     },
     {
       "id": "RU-northwestern-fed-district",
@@ -443,38 +487,43 @@
     },
     {
       "id": "RU-siberian-fed-district",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/RU-siberian-fed-district.zip",
-      "bytes": 119777659,
-      "version": "2026-11-08",
-      "region": "Siberian Federal District"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/RU-siberian-fed-district.zip",
+      "bytes": 119975752,
+      "version": "2026-12-04",
+      "region": "Siberian Federal District",
+      "sha256": "c435cd88d3744305b5713e79aa320cd7a7292736b1910008a13177038ce4e2a9"
     },
     {
       "id": "RU-south-fed-district",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/RU-south-fed-district.zip",
-      "bytes": 88759932,
-      "version": "2026-11-08",
-      "region": "South Federal District"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/RU-south-fed-district.zip",
+      "bytes": 88956291,
+      "version": "2026-12-04",
+      "region": "South Federal District",
+      "sha256": "536dd134dddd6f6969225036cd52a4adf88828bd3ee744feb714a5ede66051c2"
     },
     {
       "id": "RU-ural-fed-district",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/RU-ural-fed-district.zip",
-      "bytes": 82234168,
-      "version": "2026-11-08",
-      "region": "Ural Federal District"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/RU-ural-fed-district.zip",
+      "bytes": 82330115,
+      "version": "2026-12-04",
+      "region": "Ural Federal District",
+      "sha256": "a5cd267f19333026c79174ff356bd174e787de4c6d6192eb1268229a07f7627f"
     },
     {
       "id": "RU-volga-fed-district",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/RU-volga-fed-district.zip",
-      "bytes": 183888641,
-      "version": "2026-11-08",
-      "region": "Volga Federal District"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/RU-volga-fed-district.zip",
+      "bytes": 184384838,
+      "version": "2026-12-04",
+      "region": "Volga Federal District",
+      "sha256": "bac7351d81a20bcdf86c10e4dfeb7d144441b341ee519fd2fce1a27576770a1c"
     },
     {
       "id": "CA-alberta",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/CA-alberta.zip",
-      "bytes": 48239049,
-      "version": "2026-11-08",
-      "region": "Alberta"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/CA-alberta.zip",
+      "bytes": 48404290,
+      "version": "2026-12-04",
+      "region": "Alberta",
+      "sha256": "48ab46745893a47cfc9a98c5d67c57d1518502df092a443a4e102db6f11e730b"
     },
     {
       "id": "CA-british-columbia",
@@ -485,10 +534,11 @@
     },
     {
       "id": "CA-manitoba",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/CA-manitoba.zip",
-      "bytes": 13708853,
-      "version": "2026-11-08",
-      "region": "Manitoba"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/CA-manitoba.zip",
+      "bytes": 13995455,
+      "version": "2026-12-04",
+      "region": "Manitoba",
+      "sha256": "ab1a697cc9d870bf7d2d1b5beeacab76b92c528bf6fcf0310a2b7a53e2f6ee9d"
     },
     {
       "id": "CA-new-brunswick",
@@ -499,10 +549,11 @@
     },
     {
       "id": "CA-newfoundland-and-labrador",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/CA-newfoundland-and-labrador.zip",
-      "bytes": 9001094,
-      "version": "2026-11-08",
-      "region": "Newfoundland and Labrador"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/CA-newfoundland-and-labrador.zip",
+      "bytes": 9038420,
+      "version": "2026-12-04",
+      "region": "Newfoundland and Labrador",
+      "sha256": "746be6cc0ae35a3880b5b8eb8c8c13a58de91eae15c1d386de1674dcc952953b"
     },
     {
       "id": "CA-northwest-territories",
@@ -513,10 +564,11 @@
     },
     {
       "id": "CA-nova-scotia",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/CA-nova-scotia.zip",
-      "bytes": 14761396,
-      "version": "2026-11-08",
-      "region": "Nova Scotia"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/CA-nova-scotia.zip",
+      "bytes": 14844625,
+      "version": "2026-12-04",
+      "region": "Nova Scotia",
+      "sha256": "2ea11f144a0487ade1f1680b0db49b3d22a632e858e17a9656b8ff8565043ea3"
     },
     {
       "id": "CA-nunavut",
@@ -534,17 +586,19 @@
     },
     {
       "id": "CA-prince-edward-island",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/CA-prince-edward-island.zip",
-      "bytes": 1918197,
-      "version": "2026-11-08",
-      "region": "Prince Edward Island"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/CA-prince-edward-island.zip",
+      "bytes": 1920073,
+      "version": "2026-12-04",
+      "region": "Prince Edward Island",
+      "sha256": "d05619898a571b7696f2a14c06aa8a014c56a05a6c1507e79aa864692e4845bf"
     },
     {
       "id": "CA-quebec",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/CA-quebec.zip",
-      "bytes": 65242541,
-      "version": "2026-11-08",
-      "region": "Quebec"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/CA-quebec.zip",
+      "bytes": 70161089,
+      "version": "2026-12-04",
+      "region": "Quebec",
+      "sha256": "b97e5f0f894776731c4bff7fcc44fe827ff08d08cd748e3e2ecc675ef8a0c01d"
     },
     {
       "id": "CA-saskatchewan",
@@ -555,10 +609,11 @@
     },
     {
       "id": "CA-yukon",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/CA-yukon.zip",
-      "bytes": 1743715,
-      "version": "2026-11-08",
-      "region": "Yukon"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/CA-yukon.zip",
+      "bytes": 1750778,
+      "version": "2026-12-04",
+      "region": "Yukon",
+      "sha256": "8b0137d860c92aed77c01ded45318131fe4ff6ad1cc16083fb8a901232d16c09"
     },
     {
       "id": "US-alabama",
@@ -576,10 +631,11 @@
     },
     {
       "id": "US-arizona",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-arizona.zip",
-      "bytes": 89645415,
-      "version": "2026-11-08",
-      "region": "Arizona"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-arizona.zip",
+      "bytes": 89830885,
+      "version": "2026-12-04",
+      "region": "Arizona",
+      "sha256": "e094d988b47fbd2790232c360344623690e90ef406e2bd2b89ed2422d152a697"
     },
     {
       "id": "US-arkansas",
@@ -604,59 +660,67 @@
     },
     {
       "id": "US-connecticut",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-connecticut.zip",
-      "bytes": 33669442,
-      "version": "2026-11-08",
-      "region": "Connecticut"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-connecticut.zip",
+      "bytes": 33731276,
+      "version": "2026-12-04",
+      "region": "Connecticut",
+      "sha256": "b0262544795e9209a6e5bd744aeda078e5d8bf92a80057c6c3fb8bda2aac9769"
     },
     {
       "id": "US-delaware",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-delaware.zip",
-      "bytes": 9465133,
-      "version": "2026-11-08",
-      "region": "Delaware"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-delaware.zip",
+      "bytes": 9487741,
+      "version": "2026-12-04",
+      "region": "Delaware",
+      "sha256": "e499eb9d3e81d56649ab15f90cc996ec4faed093371cfecdcf1a8533a55bc9d9"
     },
     {
       "id": "US-district-of-columbia",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-district-of-columbia.zip",
-      "bytes": 2354057,
-      "version": "2026-11-08",
-      "region": "District of Columbia"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-district-of-columbia.zip",
+      "bytes": 2360970,
+      "version": "2026-12-04",
+      "region": "District of Columbia",
+      "sha256": "63ed3408f8b9b3b47dad071fecf47d08aafb0a49ed45a79f5db7cc363c465226"
     },
     {
       "id": "US-florida",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-florida.zip",
-      "bytes": 167174697,
-      "version": "2026-11-08",
-      "region": "Florida"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-florida.zip",
+      "bytes": 167377885,
+      "version": "2026-12-04",
+      "region": "Florida",
+      "sha256": "ea7660090bfcb89ee86d86bb021aba5d95637c1a09f772b27c4bb9d3922950b6"
     },
     {
       "id": "US-georgia",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-georgia.zip",
-      "bytes": 114605345,
-      "version": "2026-11-08",
-      "region": "Georgia"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-georgia.zip",
+      "bytes": 114816151,
+      "version": "2026-12-04",
+      "region": "Georgia",
+      "sha256": "e877648306a59242b081c3370d553ee51c846635f1a988c4b398d1ed99b8ea58"
     },
     {
       "id": "US-hawaii",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-hawaii.zip",
-      "bytes": 6994531,
-      "version": "2026-11-08",
-      "region": "Hawaii"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-hawaii.zip",
+      "bytes": 6994520,
+      "version": "2026-12-04",
+      "region": "Hawaii",
+      "sha256": "7e8692a198d04b6efb6fe4745d39181ccca198453bcc428ef70d0ab5f6d18e40"
     },
     {
       "id": "US-idaho",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-idaho.zip",
-      "bytes": 49586108,
-      "version": "2026-11-08",
-      "region": "Idaho"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-idaho.zip",
+      "bytes": 49669534,
+      "version": "2026-12-04",
+      "region": "Idaho",
+      "sha256": "f0dba6f940a98b6557c76ece9476a7279143ba87b336dd687ee44bbef0b64dc6"
     },
     {
       "id": "US-illinois",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-illinois.zip",
-      "bytes": 113890407,
-      "version": "2026-11-08",
-      "region": "Illinois"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-illinois.zip",
+      "bytes": 114172140,
+      "version": "2026-12-04",
+      "region": "Illinois",
+      "sha256": "6cf32c930337c34ac964edbb2341d6b0e3495136a6479ee447c0887c15fe1bb4"
     },
     {
       "id": "US-indiana",
@@ -667,87 +731,99 @@
     },
     {
       "id": "US-iowa",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-iowa.zip",
-      "bytes": 42892615,
-      "version": "2026-11-08",
-      "region": "Iowa"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-iowa.zip",
+      "bytes": 42952328,
+      "version": "2026-12-04",
+      "region": "Iowa",
+      "sha256": "fe9e5ba88d2120d1df7cd639080e877be1b2f667b1ecfeac839687a88b5d2e75"
     },
     {
       "id": "US-kansas",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-kansas.zip",
-      "bytes": 54963277,
-      "version": "2026-11-08",
-      "region": "Kansas"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-kansas.zip",
+      "bytes": 55019449,
+      "version": "2026-12-04",
+      "region": "Kansas",
+      "sha256": "fba8fdd78bb14fdd9d6648ff80683c2c84982ab710471d196bdc64b4ef0bce1d"
     },
     {
       "id": "US-kentucky",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-kentucky.zip",
-      "bytes": 65128638,
-      "version": "2026-11-08",
-      "region": "Kentucky"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-kentucky.zip",
+      "bytes": 65365796,
+      "version": "2026-12-04",
+      "region": "Kentucky",
+      "sha256": "c1d2c6e7dc4dc2f995b1f8a891ae173d91357530557699a1940d55b185a6a7d4"
     },
     {
       "id": "US-louisiana",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-louisiana.zip",
-      "bytes": 47125231,
-      "version": "2026-11-08",
-      "region": "Louisiana"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-louisiana.zip",
+      "bytes": 47223431,
+      "version": "2026-12-04",
+      "region": "Louisiana",
+      "sha256": "d2eb16186f4e9179ce0d081c033051452ed0087857504fc88dbcf716baf7bed5"
     },
     {
       "id": "US-maine",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-maine.zip",
-      "bytes": 25994575,
-      "version": "2026-11-08",
-      "region": "Maine"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-maine.zip",
+      "bytes": 26035396,
+      "version": "2026-12-04",
+      "region": "Maine",
+      "sha256": "bf56e340693991fd92b17a733762ac43bbc265310b22bcb1d67bcc7c74bd60a6"
     },
     {
       "id": "US-maryland",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-maryland.zip",
-      "bytes": 56284158,
-      "version": "2026-11-08",
-      "region": "Maryland"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-maryland.zip",
+      "bytes": 56421069,
+      "version": "2026-12-04",
+      "region": "Maryland",
+      "sha256": "4e7b701b43bce061e06a8b664003b653542a7954629a02082a71361ad7de1f77"
     },
     {
       "id": "US-massachusetts",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-massachusetts.zip",
-      "bytes": 55695710,
-      "version": "2026-11-08",
-      "region": "Massachusetts"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-massachusetts.zip",
+      "bytes": 55764748,
+      "version": "2026-12-04",
+      "region": "Massachusetts",
+      "sha256": "970b84ccf7038defd9ed21f56c526fa739ea7d736bf3b6cbbbddbaee0fb8c936"
     },
     {
       "id": "US-michigan",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-michigan.zip",
-      "bytes": 114446889,
-      "version": "2026-11-08",
-      "region": "Michigan"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-michigan.zip",
+      "bytes": 114781126,
+      "version": "2026-12-04",
+      "region": "Michigan",
+      "sha256": "b9a9953bc7abcbcab7a81acbd9dd289910ad2a40b75c48fa4c641fce7ecd2558"
     },
     {
       "id": "US-minnesota",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-minnesota.zip",
-      "bytes": 67984168,
-      "version": "2026-11-08",
-      "region": "Minnesota"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-minnesota.zip",
+      "bytes": 68247040,
+      "version": "2026-12-04",
+      "region": "Minnesota",
+      "sha256": "c76152a7e28346fb6fecf0e8bd4a1564f69f16501148517d78def5ff8af506eb"
     },
     {
       "id": "US-mississippi",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-mississippi.zip",
-      "bytes": 42993826,
-      "version": "2026-11-08",
-      "region": "Mississippi"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-mississippi.zip",
+      "bytes": 43052576,
+      "version": "2026-12-04",
+      "region": "Mississippi",
+      "sha256": "4a1a8fbb854ae78b2793050ea4f4260f7a545eb69d5685af8cdd6dc64ee0b5e6"
     },
     {
       "id": "US-missouri",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-missouri.zip",
-      "bytes": 91812627,
-      "version": "2026-11-08",
-      "region": "Missouri"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-missouri.zip",
+      "bytes": 91908418,
+      "version": "2026-12-04",
+      "region": "Missouri",
+      "sha256": "99869b771271ab1ec73bf49bb42e9d851afd08840b1a5b44898f42c82b44646b"
     },
     {
       "id": "US-montana",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-montana.zip",
-      "bytes": 41084193,
-      "version": "2026-11-08",
-      "region": "Montana"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-montana.zip",
+      "bytes": 41171794,
+      "version": "2026-12-04",
+      "region": "Montana",
+      "sha256": "9561061a1c1a96594a2702ac6cc0eeb6e60791839332c28cf786c83bcf2fc840"
     },
     {
       "id": "US-nebraska",
@@ -758,31 +834,35 @@
     },
     {
       "id": "US-nevada",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-nevada.zip",
-      "bytes": 50771637,
-      "version": "2026-11-08",
-      "region": "Nevada"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-nevada.zip",
+      "bytes": 50823263,
+      "version": "2026-12-04",
+      "region": "Nevada",
+      "sha256": "e430f9f5fcd89bed4f5dfd9da130c5272fdec33be790af07a85ba1da147caebf"
     },
     {
       "id": "US-new-hampshire",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-new-hampshire.zip",
-      "bytes": 23508170,
-      "version": "2026-11-08",
-      "region": "New Hampshire"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-new-hampshire.zip",
+      "bytes": 23550272,
+      "version": "2026-12-04",
+      "region": "New Hampshire",
+      "sha256": "8fb34acbfae809a5a321e42f0110f909e32f787a717630d5a4a36daf3a34767c"
     },
     {
       "id": "US-new-jersey",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-new-jersey.zip",
-      "bytes": 54917129,
-      "version": "2026-11-08",
-      "region": "New Jersey"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-new-jersey.zip",
+      "bytes": 55006814,
+      "version": "2026-12-04",
+      "region": "New Jersey",
+      "sha256": "afa9282f304fabd152f9941e4dd6295c2295cccdae12d05ba79ee19bc8c1ed44"
     },
     {
       "id": "US-new-mexico",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-new-mexico.zip",
-      "bytes": 51328584,
-      "version": "2026-11-08",
-      "region": "New Mexico"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-new-mexico.zip",
+      "bytes": 51389104,
+      "version": "2026-12-04",
+      "region": "New Mexico",
+      "sha256": "e1b838584a7de6b1498b1ab6e65c4a9420db30f937364ca260143e376eabb169"
     },
     {
       "id": "US-new-york",
@@ -793,31 +873,35 @@
     },
     {
       "id": "US-north-carolina",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-north-carolina.zip",
-      "bytes": 146599592,
-      "version": "2026-11-08",
-      "region": "North Carolina"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-north-carolina.zip",
+      "bytes": 146800899,
+      "version": "2026-12-04",
+      "region": "North Carolina",
+      "sha256": "35811d03db7c5af89c4088b6153fb99d502772653397863d85f789d454dfbb39"
     },
     {
       "id": "US-north-dakota",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-north-dakota.zip",
-      "bytes": 28911790,
-      "version": "2026-11-08",
-      "region": "North Dakota"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-north-dakota.zip",
+      "bytes": 28930636,
+      "version": "2026-12-04",
+      "region": "North Dakota",
+      "sha256": "5b659505597fc80a975eae85a0c022761c94421ff8df9578c6060fa5aa253ead"
     },
     {
       "id": "US-ohio",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-ohio.zip",
-      "bytes": 125836828,
-      "version": "2026-11-08",
-      "region": "Ohio"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-ohio.zip",
+      "bytes": 126255513,
+      "version": "2026-12-04",
+      "region": "Ohio",
+      "sha256": "1da832932ee8884fc7815fa1bc94f3b6e0b0ca066036dad30ee882b3b2fdc3c0"
     },
     {
       "id": "US-oklahoma",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-oklahoma.zip",
-      "bytes": 63871270,
-      "version": "2026-11-08",
-      "region": "Oklahoma"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-oklahoma.zip",
+      "bytes": 64086222,
+      "version": "2026-12-04",
+      "region": "Oklahoma",
+      "sha256": "c67ff64a0147d8ebde24c42fa38617555fdb1e5c61fe37e30a1ef0fa3f7fe1ae"
     },
     {
       "id": "US-oregon",
@@ -828,24 +912,27 @@
     },
     {
       "id": "US-pennsylvania",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-pennsylvania.zip",
-      "bytes": 129274131,
-      "version": "2026-11-08",
-      "region": "Pennsylvania"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-pennsylvania.zip",
+      "bytes": 129452323,
+      "version": "2026-12-04",
+      "region": "Pennsylvania",
+      "sha256": "35f1bfacbdcfa9e8a97b0edfa2b7b5b5d104b17a77aaf34bb09444139bf8a074"
     },
     {
       "id": "US-puerto-rico",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-puerto-rico.zip",
-      "bytes": 18611961,
-      "version": "2026-11-08",
-      "region": "Puerto Rico"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-puerto-rico.zip",
+      "bytes": 18633886,
+      "version": "2026-12-04",
+      "region": "Puerto Rico",
+      "sha256": "f4569940e453b4042327c34f850a66167fe0e204046ca707e4110b6a5a8f69ec"
     },
     {
       "id": "US-rhode-island",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-rhode-island.zip",
-      "bytes": 7971780,
-      "version": "2026-11-08",
-      "region": "Rhode Island"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-rhode-island.zip",
+      "bytes": 7979848,
+      "version": "2026-12-04",
+      "region": "Rhode Island",
+      "sha256": "2dc57b8e71adfaecb9f123f57273acdde141781f23f3ebeeb25115aaaeaaeaec"
     },
     {
       "id": "US-south-carolina",
@@ -856,24 +943,27 @@
     },
     {
       "id": "US-south-dakota",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-south-dakota.zip",
-      "bytes": 22397021,
-      "version": "2026-11-08",
-      "region": "South Dakota"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-south-dakota.zip",
+      "bytes": 22510576,
+      "version": "2026-12-04",
+      "region": "South Dakota",
+      "sha256": "144e5166fbca5936b35c730d7bc5dfd72d1fbf6d6c3a91c43ad6d9e19ad577e7"
     },
     {
       "id": "US-tennessee",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-tennessee.zip",
-      "bytes": 84692233,
-      "version": "2026-11-08",
-      "region": "Tennessee"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-tennessee.zip",
+      "bytes": 84883660,
+      "version": "2026-12-04",
+      "region": "Tennessee",
+      "sha256": "a0961128f3b95479d95a0df73c11c8d5962934e099472564f60bdaae246caa1b"
     },
     {
       "id": "US-texas",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-texas.zip",
-      "bytes": 311985565,
-      "version": "2026-11-08",
-      "region": "Texas"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-texas.zip",
+      "bytes": 312569200,
+      "version": "2026-12-04",
+      "region": "Texas",
+      "sha256": "027624e08dcd3683db0055faa556604a191b1944448be3242d3b3d50d9d68d2b"
     },
     {
       "id": "US-us-virgin-islands",
@@ -884,52 +974,59 @@
     },
     {
       "id": "US-utah",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-utah.zip",
-      "bytes": 44320241,
-      "version": "2026-11-08",
-      "region": "Utah"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-utah.zip",
+      "bytes": 44423275,
+      "version": "2026-12-04",
+      "region": "Utah",
+      "sha256": "23f46cd769df3574a5597d986a245b0210865854e3bfa8b85c64683cdb1025e3"
     },
     {
       "id": "US-vermont",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-vermont.zip",
-      "bytes": 12876342,
-      "version": "2026-11-08",
-      "region": "Vermont"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-vermont.zip",
+      "bytes": 12889223,
+      "version": "2026-12-04",
+      "region": "Vermont",
+      "sha256": "172d3bf4baf7c93e57e7d49384d40d5fbcff143ac16375fd8a058f88d41524ef"
     },
     {
       "id": "US-virginia",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-virginia.zip",
-      "bytes": 112439416,
-      "version": "2026-11-08",
-      "region": "Virginia"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-virginia.zip",
+      "bytes": 112732936,
+      "version": "2026-12-04",
+      "region": "Virginia",
+      "sha256": "e7fae8fdb2b195479bf4d60177951ba8fcb413e34dd7165cd7dd12aab7f6de3c"
     },
     {
       "id": "US-washington",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-washington.zip",
-      "bytes": 90509135,
-      "version": "2026-11-08",
-      "region": "Washington"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-washington.zip",
+      "bytes": 90759007,
+      "version": "2026-12-04",
+      "region": "Washington",
+      "sha256": "fa3948705e3e32a5139e2960cf43adde662d39f29c924fca26b5d7afead0aea3"
     },
     {
       "id": "US-west-virginia",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-west-virginia.zip",
-      "bytes": 32137237,
-      "version": "2026-11-08",
-      "region": "West Virginia"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-west-virginia.zip",
+      "bytes": 32217114,
+      "version": "2026-12-04",
+      "region": "West Virginia",
+      "sha256": "f21e607858e87f9cacc6dd970973118e648aa01fd42cedf324ce991e67bbe2c4"
     },
     {
       "id": "US-wisconsin",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-wisconsin.zip",
-      "bytes": 77431576,
-      "version": "2026-11-08",
-      "region": "Wisconsin"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-wisconsin.zip",
+      "bytes": 77630587,
+      "version": "2026-12-04",
+      "region": "Wisconsin",
+      "sha256": "050881382d64cd95a848ee5df1afd506b52ea24e86520f3a3f3bc57ca5e3584f"
     },
     {
       "id": "US-wyoming",
-      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-11-08/US-wyoming.zip",
-      "bytes": 35670002,
-      "version": "2026-11-08",
-      "region": "Wyoming"
+      "url": "https://github.com/yigitkalaycioglu/yigitkalaycioglu.github.io/releases/download/rota-2026-12-04/US-wyoming.zip",
+      "bytes": 35426524,
+      "version": "2026-12-04",
+      "region": "Wyoming",
+      "sha256": "bb829da23497bdef9a0f91328179413237820717f67ef492454564897e75ca63"
     }
   ]
 }
